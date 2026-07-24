@@ -14,7 +14,8 @@ import uuid
 
 import streamlit as st
 from dotenv import load_dotenv
-
+import os 
+api_key = os.getenv('GROQ_API_KEY')
 from chatbot import (
     build_chain_with_history,
     clear_session,
